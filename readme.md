@@ -104,22 +104,6 @@ or simply use the **Live Server** extension in VS Code.
 
 ---
 
-## 📸 Screenshot
-
-Add a screenshot of the game here:
-
-```text
-screenshots/gameplay.png
-```
-
-Then replace this section with:
-
-```md
-![Gameplay](screenshots/gameplay.png)
-```
-
----
-
 ## 👨‍💻 Author
 
 **Oreskov**
